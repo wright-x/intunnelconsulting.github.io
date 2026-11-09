@@ -900,16 +900,16 @@
     "prompt": "A premium editorial beverage photograph of Kashmiri Kahwa: Fragrant warming tea with saffron and traditional spices. Presented in/on a traditional handmade clay kulhad cup resting on a small wooden saucer, with a thin layer of froth, a cinnamon stick or star anise resting beside it. Ultra-premium, fine-dining editorial beverage photography — the glass or cup styled thoughtfully with a well-placed garnish, never cluttered. Bright, clean white studio background: seamless white backdrop, soft directional studio lighting from one side, soft natural shadow, straight-on eye-level angle. Photorealistic, shot on a full-frame camera, ultra-detailed, natural condensation and ice clarity where relevant, 2K quality. No text, no logos, no hands, no watermark, no restaurant background of any kind — pure white studio only."
   },
   {
-    "name": "Kesar Badam Milk",
+    "name": "Elaichi Masala Milk",
     "price_k": 95,
-    "slug": "kesar-badam-milk",
+    "slug": "elaichi-masala-milk",
     "category": "CHAI",
     "veg": true,
     "jain": false,
     "spice": 0,
     "hero": false,
-    "description": "Warm saffron milk with almond and cardamom.",
-    "prompt": "A premium editorial beverage photograph of Kesar Badam Milk: Warm saffron milk with almond and cardamom. Presented in/on a traditional handmade clay kulhad cup resting on a small wooden saucer, with a thin layer of froth, a cinnamon stick or star anise resting beside it. Ultra-premium, fine-dining editorial beverage photography — the glass or cup styled thoughtfully with a well-placed garnish, never cluttered. Bright, clean white studio background: seamless white backdrop, soft directional studio lighting from one side, soft natural shadow, straight-on eye-level angle. Photorealistic, shot on a full-frame camera, ultra-detailed, natural condensation and ice clarity where relevant, 2K quality. No text, no logos, no hands, no watermark, no restaurant background of any kind — pure white studio only."
+    "description": "Warm milk infused with cardamom and aromatic spices.",
+    "prompt": "A premium editorial beverage photograph of Elaichi Masala Milk: Warm milk infused with cardamom and aromatic spices. Presented in/on a traditional handmade clay kulhad cup resting on a small wooden saucer, with a thin layer of froth, a cinnamon stick or star anise resting beside it. Ultra-premium, fine-dining editorial beverage photography — the glass or cup styled thoughtfully with a well-placed garnish, never cluttered. Bright, clean white studio background: seamless white backdrop, soft directional studio lighting from one side, soft natural shadow, straight-on eye-level angle. Photorealistic, shot on a full-frame camera, ultra-detailed, natural condensation and ice clarity where relevant, 2K quality. No text, no logos, no hands, no watermark, no restaurant background of any kind — pure white studio only."
   },
   {
     "name": "Hot Chocolate",

@@ -260,7 +260,7 @@ items = [
     item("Masala Chai", 60, "CHAI", "Indian milk tea brewed with aromatic spices."),
     item("Adrak Ginger Chai", 65, "CHAI", "Strong Indian tea brewed with fresh ginger."),
     item("Kashmiri Kahwa", 75, "CHAI", "Fragrant warming tea with saffron and traditional spices."),
-    item("Kesar Badam Milk", 95, "CHAI", "Warm saffron milk with almond and cardamom."),
+    item("Elaichi Masala Milk", 95, "CHAI", "Warm milk infused with cardamom and aromatic spices."),
     item("Hot Chocolate", 90, "CHAI", "Rich warm hot chocolate."),
     # ---------------- LASSI & COLD DRINKS ----------------
     item("Traditional Sweet Lassi", 105, "COLD DRINKS", "Traditional sweetened yoghurt drink.",
