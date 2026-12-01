@@ -4,16 +4,16 @@ import os
 
 ORDER = [
     "cover",
-    "dips-1", "dips-2",
-    "soups-1",
+    "soups-1", "soups-2",
     "salads-1", "salads-2",
-    "wraps-1", "wraps-2",
-    "favourites-hero", "favourites-1", "favourites-2",
+    "favourites-hero", "favourites-1", "favourites-2", "favourites-3",
+    "dips-1", "dips-2",
     "grill-hero", "grill-1", "grill-2", "grill-3",
     "rice-hero", "rice-1", "rice-2", "rice-3",
     "biryani-1", "biryani-2",
-    "sides-hero", "sides-1",
-    "drinks-1",
+    "sides-1", "sides-2",
+    "drinks-1", "drinks-2", "drinks-3",
+    "vegetarian-1",
     "closing",
 ]
 

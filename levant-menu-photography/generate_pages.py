@@ -33,7 +33,7 @@ def call_gemini(prompt, ref_parts, max_retries=5):
         "contents": [{"parts": parts}],
         "generationConfig": {
             "responseModalities": ["TEXT", "IMAGE"],
-            "imageConfig": {"imageSize": "2K", "aspectRatio": "3:4"},
+            "imageConfig": {"imageSize": "1K", "aspectRatio": "3:4"},
         },
     }
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
@@ -112,7 +112,8 @@ def footer(page_num):
         "line: at the far left, a small green-outlined circular icon of "
         "a single leaf immediately followed by small gold text reading "
         "'VEG = Vegetarian'; centered, small gold italic text reading "
-        "'Prices include tax and service charge'; at the far right, "
+        "'VAT and service charge extra. 3% additional charge on credit "
+        "card payments.'; at the far right, "
         f"small gold text reading '{page_num}/{TOTAL_PAGES}'. Do not "
         "render any full logo lockup, brand name, or tagline elsewhere "
         "on this page.\n\n"
@@ -122,7 +123,8 @@ def footer(page_num):
 def footer_render_lines(page_num):
     return (
         f"Footer left: 'VEG = Vegetarian' (with small leaf icon)\n"
-        f"Footer center: 'Prices include tax and service charge'\n"
+        f"Footer center: 'VAT and service charge extra. 3% additional "
+        f"charge on credit card payments.'\n"
         f"Footer right page number: '{page_num}/{TOTAL_PAGES}'\n"
     )
 
@@ -349,17 +351,18 @@ def closing_prompt(page_num):
 
 
 CATEGORIES = [
-    ("DIPS", "DIPS & MEZZE", "PART ONE", "DM", "dips", None),
-    ("SOUPS", "SOUPS", "PART TWO", "SP", "soups", None),
-    ("SALADS", "FRESH SALADS", "PART THREE", "SL", "salads", None),
-    ("WRAPS", "SHAWARMA & WRAPS", "PART FOUR", "WR", "wraps", None),
-    ("FAVOURITES", "ALL-DAY FAVOURITES & SHARING", "PART FIVE", "FV", "favourites", None),
-    ("GRILL", "CHARCOAL GRILL & MEDITERRANEAN", "PART SIX", "GR", "grill", None),
-    ("RICE", "SIGNATURE ARABIC RICE", "PART SEVEN", "RC", "rice", None),
-    ("BIRYANI", "BIRYANI & OTHER RICE", "PART EIGHT", "BR", "biryani", None),
-    ("SIDES", "SIDES & DESSERT", "PART NINE", "SD", "sides", None),
-    ("DRINKS", "ARABIC CHAI & COFFEE", "PART TEN", "DR", "drinks", None),
+    (["SOUPS"], "SOUPS & STARTERS", "PART ONE", "SP", "soups", None),
+    (["SALADS"], "FRESH SALADS", "PART TWO", "SL", "salads", None),
+    (["WRAPS", "FAVOURITES"], "SHAWARMA & ALL-DAY FAVOURITES", "PART THREE", "FV", "favourites", None),
+    (["DIPS"], "DIPS & MEZZE", "PART FOUR", "DM", "dips", None),
+    (["GRILL"], "CHARCOAL GRILL & MEDITERRANEAN", "PART FIVE", "GR", "grill", None),
+    (["RICE"], "SIGNATURE ARABIC RICE", "PART SIX", "RC", "rice", None),
+    (["BIRYANI"], "BIRYANI & OTHER RICE", "PART SEVEN", "BR", "biryani", None),
+    (["SIDES"], "SIDES & DESSERT", "PART EIGHT", "SD", "sides", None),
+    (["DRINKS"], "DRINKS", "PART NINE", "DR", "drinks", None),
 ]
+
+VEGETARIAN_SHOWCASE = ["Falafel Plate", "Vegetable Biryani", "Vegetarian Seekh Kebabs"]
 
 
 def balanced_chunks(lst, max_size):
@@ -378,8 +381,8 @@ def balanced_chunks(lst, max_size):
 
 PAGES = []
 
-for cat_key, title, kicker, tag_prefix, slug_prefix, note in CATEGORIES:
-    cat_items = [it for it in ITEMS if it["category"] == cat_key]
+for cat_keys, title, kicker, tag_prefix, slug_prefix, note in CATEGORIES:
+    cat_items = [it for it in ITEMS if it["category"] in cat_keys]
     heroes = [it for it in cat_items if it["hero"]]
     normal = [it["name"] for it in cat_items if not it["hero"]]
     name_to_idx = {it["name"]: i + 1 for i, it in enumerate(cat_items)}
@@ -404,6 +407,13 @@ for cat_key, title, kicker, tag_prefix, slug_prefix, note in CATEGORIES:
             "note": page_note,
         })
 
+
+PAGES.append({
+    "slug": "vegetarian-1", "kind": "section", "names": VEGETARIAN_SHOWCASE,
+    "tag_prefix": "VG", "start_tag": 1,
+    "title": "VEGETARIAN MENU", "kicker": "PART TEN",
+    "note": "A wide selection of additional vegetarian dishes is available across every section of this menu, marked with a leaf icon.",
+})
 
 TOTAL_PAGES = len(PAGES) + 2
 PAGE_NUMBER = {"cover": 1}
