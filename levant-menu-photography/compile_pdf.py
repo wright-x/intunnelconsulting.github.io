@@ -11,9 +11,9 @@ ORDER = [
     "grill-hero", "grill-1", "grill-2", "grill-3",
     "rice-hero", "rice-1", "rice-2", "rice-3",
     "biryani-1", "biryani-2",
+    "vegetarian-1", "vegetarian-2",
     "sides-1", "sides-2",
     "drinks-1", "drinks-2", "drinks-3",
-    "vegetarian-1",
     "closing",
 ]
 
