@@ -302,7 +302,7 @@ items = [
          "Soft warm Arabic bread, perfect with dips and grills.",
          "خبز عربي طري ودافئ، مثالي مع المقبلات والمشاوي.", veg=True,
          vessel="a woven bread basket lined with a cloth napkin",
-         extra="Two or three rounds of soft warm pita bread, lightly puffed, stacked neatly in the basket."),
+         extra="Two or three rounds of soft warm pita bread, lightly puffed, stacked neatly in the basket. ABSOLUTELY NO dip, sauce, ramekin, or bowl of any kind anywhere in frame — the bread stands alone with only a light herb garnish, nothing else on the plate or basket."),
     item("Kheer", "خير", 89, "SIDES",
          "Traditional slow-cooked rice pudding with cardamom, saffron and nuts.",
          "مهلبية أرز تقليدية مطهوة ببطء بالهيل والزعفران والمكسرات.", veg=True,
