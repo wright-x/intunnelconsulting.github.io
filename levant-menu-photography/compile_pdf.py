@@ -15,6 +15,8 @@ ORDER = [
     "vegetarian-1", "vegetarian-2",
     "bread", "dessert",
     "drinks-1", "drinks-2", "drinks-3", "drinks-4",
+    "drinks-5", "drinks-6", "drinks-7",
+    "spirits-1", "spirits-2", "spirits-3", "spirits-4", "spirits-5", "spirits-6",
     "closing",
 ]
 
@@ -27,8 +29,18 @@ if missing:
 
 print(f"Compiling {len(paths)} pages...")
 
+highres_paths = []
+highres_tmp_dir = "/tmp/levant_highres_pages"
+os.makedirs(highres_tmp_dir, exist_ok=True)
+for name in ORDER:
+    src = os.path.join(SRC_DIR, f"{name}.png")
+    dst = os.path.join(highres_tmp_dir, f"{name}.jpg")
+    img = Image.open(src).convert("RGB")
+    img.save(dst, "JPEG", quality=95)
+    highres_paths.append(dst)
+
 with open("Levant_Menu.pdf", "wb") as f:
-    f.write(img2pdf.convert(paths))
+    f.write(img2pdf.convert(highres_paths))
 print("Wrote Levant_Menu.pdf")
 
 compressed_paths = []
