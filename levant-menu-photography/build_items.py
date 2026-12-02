@@ -134,6 +134,10 @@ items = [
     item("Tahini Sauce", "صلصة الطحينة", 79, "DIPS",
          "Rich sesame dip with a light lemon and garlic note.",
          "صلصة طحينة غنية بلمسة خفيفة من الليمون والثوم.", veg=True),
+    item("Labneh", "لبنة", 89, "DIPS",
+         "Thick strained yogurt served with olive oil and za'atar.",
+         "لبنة سميكة مصفاة تُقدَّم مع زيت الزيتون والزعتر.", veg=True, new=True,
+         extra="No bread or pita anywhere in frame — this dip is served completely on its own, just the yogurt in its bowl with the olive oil and za'atar garnish."),
 
     # ---------------- SOUPS & STARTERS ----------------
     item("Lentil Soup", "شوربة العدس", 119, "SOUPS",
@@ -208,6 +212,14 @@ items = [
     item("Batata Harra (Spicy Potatoes)", "بطاطا حارة", 109, "FAVOURITES",
          "Spicy Lebanese potatoes tossed with garlic, coriander and chilli.",
          "بطاطا لبنانية حارة مع الثوم والكزبرة والفلفل الحار.", veg=True,
+         vessel="a traditional hand-painted ceramic bowl with an ornate terracotta Arabic pattern rim"),
+    item("Chicken Salona", "دجاج صالونة", 199, "FAVOURITES",
+         "Traditional Arabic chicken stew with potatoes, carrots, tomatoes and Arabic spices, served with khubz or rice.",
+         "صالونة دجاج تقليدية بالبطاطا والجزر والطماطم والبهارات العربية، تُقدَّم مع الخبز أو الأرز.", new=True,
+         vessel="a traditional hand-painted ceramic bowl with an ornate terracotta Arabic pattern rim"),
+    item("Mutton Bamia", "بامية لحم ضأن", 249, "FAVOURITES",
+         "Slow-cooked mutton with okra, garlic and a rich tomato gravy.",
+         "بامية لحم ضأن مطهوة ببطء مع الثوم وصلصة الطماطم الغنية.", new=True,
          vessel="a traditional hand-painted ceramic bowl with an ornate terracotta Arabic pattern rim"),
 
     # ---------------- CHARCOAL GRILL & MEDITERRANEAN SPECIALITIES ----------------

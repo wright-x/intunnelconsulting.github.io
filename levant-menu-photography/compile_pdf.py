@@ -6,7 +6,7 @@ ORDER = [
     "cover",
     "soups-1", "soups-2",
     "salads-1", "salads-2",
-    "favourites-hero", "favourites-1", "favourites-2", "favourites-3",
+    "favourites-hero", "favourites-1", "favourites-2", "favourites-3", "favourites-4",
     "dips-1", "dips-2",
     "grill-hero", "grill-1", "grill-2", "grill-3",
     "rice-hero", "rice-1", "rice-2", "rice-3",
