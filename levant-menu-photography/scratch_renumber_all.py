@@ -24,9 +24,8 @@ ORDER = [
     "sides-1",
     "vegetarian-1", "vegetarian-2",
     "bread", "dessert",
-    "drinks-1", "drinks-2", "drinks-3", "drinks-4",
-    "drinks-5", "drinks-6", "drinks-7",
-    "spirits-1", "spirits-2", "spirits-3", "spirits-4", "spirits-5", "spirits-6",
+    "drinks-list",
+    "spirits-list",
     "closing",
 ]
 TOTAL = len(ORDER)
