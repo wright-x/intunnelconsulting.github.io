@@ -85,14 +85,14 @@ PAGE1 = (
     "Tzatziki — 119K  تزاتزيكي\n"
     "Garlic Sauce (Toum) — 79K  صلصة الثوم\n"
     "Tahini Sauce — 79K  صلصة الطحينة\n"
-    "Labneh — 89K  لبنة\n\n"
+    "Labneh — 119K  لبنة\n\n"
     "SHARING\n"
     "Mediterranean Mezze Platter — 349K  طبق المقبلات المتوسطية\n\n"
     "Generous vertical spacing between categories, clean aligned "
     "columns, nothing crowded. One small gold line-art olive branch "
     "with a few olives sits in the empty space at the bottom of the "
     "left column.\n\n" +
-    FOOT_TMPL.format(pagenum=23)
+    FOOT_TMPL.format(pagenum=26)
 )
 
 PAGE2 = (
@@ -130,7 +130,7 @@ PAGE2 = (
     "DRINKS & BAR\n"
     "Below this heading, one short paragraph of small cream italic "
     "text reading exactly: 'Our Arabic chai, coffee, smoothies, "
-    "lassi, milkshakes and soft drinks are all vegetarian — see our "
+    "milkshakes and soft drinks are all vegetarian — see our "
     "Drinks list. White wine, red wine and all beers are also "
     "vegetarian — see our Spirits & Bar list.' No leaf icon beside "
     "this paragraph (it is a note, not a menu item).\n\n"
@@ -138,7 +138,7 @@ PAGE2 = (
     "columns, nothing crowded. One small gold line-art olive branch "
     "with a few olives sits in the empty space at the bottom of the "
     "left column.\n\n" +
-    FOOT_TMPL.format(pagenum=24)
+    FOOT_TMPL.format(pagenum=27)
 )
 
 
