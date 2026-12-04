@@ -41,9 +41,10 @@ def call_gemini_2k(prompt, ref_parts, max_retries=4):
     return None
 
 
+gp.TOTAL_PAGES = 30
 dish_names = ["Garlic Sauce (Toum)", "Tahini Sauce", "Labneh"]
 prompt = gp.build_section_prompt(
-    "DIPS & MEZZE", "PART FOUR", "DM", dish_names, 4, 11,
+    "DIPS & MEZZE", "PART FOUR", "DM", dish_names, 4, 12,
 )
 prompt = prompt.replace(
     "Props: a small scattering of whole spices near the bottom left "
