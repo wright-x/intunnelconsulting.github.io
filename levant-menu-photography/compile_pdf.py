@@ -4,7 +4,7 @@ import os
 
 ORDER = [
     "cover",
-    "soups-1", "soups-2", "starters-2",
+    "soups-2", "soups-1", "starters-2",
     "sides-1",
     "salads-1", "salads-2",
     "dips-1", "dips-2",
