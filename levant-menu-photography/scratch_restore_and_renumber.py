@@ -44,7 +44,7 @@ PLAN = [
     ("bread", "4747a69", 26),
     ("dessert", "4747a69", 27),
 ]
-TOTAL = 30
+TOTAL = 31
 
 
 def restore(slug, commit):

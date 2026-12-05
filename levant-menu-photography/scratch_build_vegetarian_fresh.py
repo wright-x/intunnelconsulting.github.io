@@ -43,7 +43,7 @@ FOOT_TMPL = (
     "reading 'VEG = Vegetarian'; centered, small gold italic text "
     "reading 'VAT and service charge extra. 3% additional charge on "
     "credit card payments.'; at the far right, small gold text "
-    "reading '{pagenum}/30'.\n\n"
+    "reading '{pagenum}/31'.\n\n"
     "Render ONLY the text explicitly listed above, exactly as "
     "written, nowhere else on the page — no other words, numbers, "
     "letters, or watermark text. Double-check every single letter and "
@@ -67,10 +67,10 @@ PAGE1 = (
     "the price in gold, and the Arabic name in smaller gold Arabic "
     "calligraphy to the right on the same line:\n\n"
     "SOUPS & STARTERS\n"
-    "Lentil Soup — 119K  شوربة العدس\n"
-    "Harira Soup — 139K  شوربة الحريرة\n"
+    "Vegetable Samosa — 119K  سمبوسة خضار\n"
     "Tomato Shorba — 119K  شوربة الطماطم\n"
-    "Vegetable Samosa — 119K  سمبوسة خضار\n\n"
+    "Lentil Soup — 119K  شوربة العدس\n"
+    "Harira Soup — 139K  شوربة الحريرة\n\n"
     "SALADS\n"
     "Arabic Salad — 119K  سلطة عربية\n"
     "Fattoush Salad — 129K  سلطة فتوش\n"
@@ -92,7 +92,7 @@ PAGE1 = (
     "columns, nothing crowded. One small gold line-art olive branch "
     "with a few olives sits in the empty space at the bottom of the "
     "left column.\n\n" +
-    FOOT_TMPL.format(pagenum=26)
+    FOOT_TMPL.format(pagenum=27)
 )
 
 PAGE2 = (
@@ -125,6 +125,7 @@ PAGE2 = (
     "Peri Peri Fries — 129K  بطاطا بيري بيري\n"
     "Cheese Fries — 149K  بطاطا بالجبن\n"
     "Arabic Bread (Pita) — 59K  خبز عربي\n"
+    "Flat Bread — 69K  خبز مسطح\n"
     "Kheer — 89K  مهلبية\n"
     "Ice Cream — 69K  آيس كريم\n\n"
     "DRINKS & BAR\n"
@@ -138,7 +139,7 @@ PAGE2 = (
     "columns, nothing crowded. One small gold line-art olive branch "
     "with a few olives sits in the empty space at the bottom of the "
     "left column.\n\n" +
-    FOOT_TMPL.format(pagenum=27)
+    FOOT_TMPL.format(pagenum=28)
 )
 
 
