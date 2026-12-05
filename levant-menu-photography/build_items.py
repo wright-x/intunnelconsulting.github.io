@@ -201,7 +201,7 @@ items = [
          "سجق دجاج مشوي يُقدَّم مع إضافات طازجة وخبز دافئ."),
     item("Arabic Omelette", "أومليت عربي", 139, "FAVOURITES",
          "A fluffy omelette with onion, tomato, herbs and mild Arabic spices.",
-         "أومليت هش بالبصل والطماطم والأعشاب وبهارات عربية خفيفة.", veg=True),
+         "أومليت هش بالبصل والطماطم والأعشاب وبهارات عربية خفيفة."),
     item("Arabic Bread with Cheese", "خبز عربي بالجبن", 149, "FAVOURITES",
          "Warm Arabic flatbread filled with melted cheese.",
          "خبز عربي دافئ محشو بالجبن الذائب.", veg=True,
