@@ -121,7 +121,7 @@ items = [
     item("Hummus", "حمص", 99, "DIPS",
          "Creamy chickpea dip blended with tahini, lemon and olive oil.",
          "حمص كريمي بالطحينة والليمون وزيت الزيتون.", veg=True),
-    item("Mutabal (Baba Ghanoush)", "متبل (بابا غنوج)", 119, "DIPS",
+    item("Mutabal", "متبل", 119, "DIPS",
          "Smoky roasted eggplant dip finished with tahini, lemon and olive oil.",
          "متبل باذنجان مشوي مدخن بالطحينة والليمون وزيت الزيتون.", veg=True),
     item("Tzatziki", "تزاتزيكي", 119, "DIPS",
