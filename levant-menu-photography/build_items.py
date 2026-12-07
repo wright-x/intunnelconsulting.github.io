@@ -263,7 +263,7 @@ items = [
          "طبق سخي من الدجاج المشوي والكباب يُقدَّم مع الخبز والسلطة والصلصات.",
          hero=True, vessel="a large long oval hammered copper sharing platter",
          extra="A large, generous sharing portion, abundant and impressive, filling the whole platter with an assortment of grilled chicken skewers, kebabs and lamb pieces, charred and glistening, never looking small or sparse."),
-    item("Vegetarian Seekh Kebabs", "سيخ كباب نباتي", 169, "GRILL",
+    item("Vegetarian Seekh Kebabs", "سيخ كباب نباتي", 199, "GRILL",
          "Spiced vegetable and paneer seekh kebabs grilled over charcoal and served with tahini.",
          "سيخ كباب نباتي متبل بالجبن والخضار مشوي على الفحم ويُقدَّم مع الطحينة.", veg=True, new=True),
     item("Grilled Chicken", "دجاج مشوي", 229, "GRILL",
