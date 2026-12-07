@@ -352,7 +352,7 @@ items = [
          "خبز نان طري مخبوز بالتندور محشو بالجبن الذائب.", veg=True, new=True,
          vessel="a plain wooden serving board",
          extra="Exactly ONE single large teardrop-shaped naan, lightly charred with blister spots, torn open slightly to reveal a melted cheese pull inside, resting alone on the board. No dip, sauce, ramekin, or bowl of any kind anywhere in frame."),
-    item("Kheer", "خير", 89, "SIDES",
+    item("Kheer", "مهلبية", 89, "SIDES",
          "Traditional slow-cooked rice pudding with cardamom, saffron and nuts.",
          "مهلبية أرز تقليدية مطهوة ببطء بالهيل والزعفران والمكسرات.", veg=True,
          vessel="a small white ceramic bowl with a simple matte finish",
