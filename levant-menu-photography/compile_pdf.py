@@ -12,7 +12,7 @@ ORDER = [
     "grill-hero", "grill-1", "grill-2", "grill-3",
     "rice-hero", "rice-1", "rice-2", "rice-3",
     "biryani-1", "biryani-2",
-    "bread", "dessert",
+    "bread", "bread-2", "dessert",
     "vegetarian-1", "vegetarian-2",
     "drinks-list",
     "spirits-list",
