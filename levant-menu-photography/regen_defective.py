@@ -110,12 +110,27 @@ CLEAN_TEXT = (
     "other text.\n\n"
 )
 
+# An approved, artifact-free page from the same menu, attached FIRST as a
+# style reference so regenerated pages stay consistent with the rest.
+STYLE_REF = os.path.join(gp.PAGES_OUT, "soups-1.png")
+STYLE_NOTE = (
+    "The FIRST attached image is an approved page from this same printed "
+    "menu, given ONLY as a style reference: match its emerald background, "
+    "faint gold lattice texture, thin gold scalloped border frame, "
+    "typography, the way the section title runs sideways up the left "
+    "edge, the tag pills and the footer. Do NOT copy any of its dishes, "
+    "photos, words or prices. The dish reference photos are the attached "
+    "images AFTER it, numbered from 1 in the order attached.\n\n"
+)
+
 TITLE_BAND = (
     "The stacked title occupies its own clear vertical band along the "
     "left edge of the page. No plate, food, prop or text block may "
     "overlap or touch any letter of the title — a plate on the left side "
     "of the page stops short of the title band instead of bleeding "
-    "underneath it.\n\n"
+    "underneath it. Leave a clear strip of empty green at least 6% of "
+    "the page width between the right edge of the title letters and the "
+    "nearest edge of any plate, rim or garnish.\n\n"
 )
 
 
@@ -143,13 +158,20 @@ def dish_line(i, name, tag):
 
 def title_block(title):
     spelled, n = gp.title_spelling(title)
+    if "&" in title:
+        # keep the ampersand as a symbol, matching the approved pages
+        spelled = "-".join(title.replace(" ", "")).replace("-&-", " & ")
+        spelled += " (with the ampersand symbol '&', never the word AND)"
+        n = len(title.replace(" ", "").replace("&", ""))
     return (
         f"Layout: the words '{title}', spelled exactly {spelled} ({n} "
         "letters, double-check every single letter including any doubled "
         "letters before finalizing — do not drop, add, repeat or merge "
-        "any letter), set very large in gold, stacked vertically down the "
-        "left edge of the page, one line of the title directly beside the "
-        "next if it wraps. "
+        "any letter), set very large in gold, running sideways up the left "
+        "edge of the page — rotated 90 degrees counter-clockwise so it "
+        "reads bottom to top like a book spine — in one line, or two "
+        "parallel lines if it is long. Never stack the letters one above "
+        "another. "
     )
 
 
@@ -162,7 +184,20 @@ def props_block(prop):
     )
 
 
-def section_prompt(title, dishes, prop):
+RIGHT_STACK = (
+    "Arrange them stacked one above another down the RIGHT half of the "
+    "page, every plate bleeding off the right edge, none of them crossing "
+    "into the left half of the page. "
+)
+TEXT_LEFT = (
+    "Each of the {n} dishes has its own text block placed to the LEFT of "
+    "its plate, in the open green column between the title band and the "
+    "plate, containing, top to bottom: "
+)
+LAYOUT_RIGHT = {"rice-1", "grill-1"}  # long titles: S-curve keeps colliding with them
+
+
+def section_prompt(title, dishes, prop, layout=None):
     n = len(dishes)
     refs = "; ".join(f"reference photo {i} is '{d}'" for i, (d, _) in enumerate(dishes, 1))
     if n == 3:
@@ -179,9 +214,11 @@ def section_prompt(title, dishes, prop):
             "right edge; dish 2 sits lower and further left, to the right "
             "of the title band. "
         )
+    if layout == "right":
+        arrange = RIGHT_STACK
     arrange += "Each plate is tilted only a few degrees, never perfectly square.\n\n"
     return (
-        gp.BACKGROUND +
+        gp.BACKGROUND + STYLE_NOTE +
         f"{'Two' if n == 2 else 'Three'} dishes, each cut out cleanly from "
         f"its reference photo with no background, floating directly on the "
         f"emerald green: {refs} — match each exactly to its own text block "
@@ -194,8 +231,9 @@ def section_prompt(title, dishes, prop):
         "elliptical shadow toward the lower right. " + arrange +
         props_block(prop) +
         title_block(title) +
-        f"Each of the {n} dishes has its own text block placed on the side "
-        "of the page opposite its plate, containing, top to bottom: a small "
+        (TEXT_LEFT.format(n=n) if layout == "right" else
+         f"Each of the {n} dishes has its own text block placed on the side "
+         "of the page opposite its plate, containing, top to bottom: ") + "a small "
         "gold-outlined pill-shaped tag, the dish name in the gold display "
         "serif, directly beneath it its Arabic translation in elegant gold "
         "Arabic calligraphy, a short thin gold hairline rule, the "
@@ -210,7 +248,7 @@ def section_prompt(title, dishes, prop):
 def hero_prompt(title, dish, prop):
     name, tag = dish
     return (
-        gp.BACKGROUND +
+        gp.BACKGROUND + STYLE_NOTE +
         "One single dish, cut out cleanly from its reference photo with no "
         f"background, floating large and confident on the emerald green: "
         f"reference photo 1 is '{name}'. Preserve the reference photo's "
@@ -301,10 +339,10 @@ def build(slug):
     kind, title, dishes, prop = PAGES[slug]
     if kind == "veglist":
         return veglist_prompt(), []
-    refs = [ref_path(d) for d, _ in dishes]
+    refs = [STYLE_REF] + [ref_path(d) for d, _ in dishes]
     if kind == "hero":
         return hero_prompt(title, dishes[0], prop), refs
-    return section_prompt(title, dishes, prop), refs
+    return section_prompt(title, dishes, prop, "right" if slug in LAYOUT_RIGHT else None), refs
 
 
 def main():
