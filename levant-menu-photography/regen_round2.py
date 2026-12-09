@@ -33,6 +33,7 @@ FOOD = {
     "salads-2": ("section", "FRESH SALADS", [("Tabbouleh Salad", "SL 03"), ("Greek Salad", "SL 04")], "zaatar", None),
     "dips-2": ("section", "DIPS & MEZZE", [("Garlic Sauce (Toum)", "DM 04"), ("Tahini Sauce", "DM 05"), ("Labneh", "DM 06")], "zaatar", None),
     "favourites-1": ("section", FAV, [("Chicken Shawarma", "FV 01"), ("Vegetable Shawarma", "FV 02"), ("Shakshuka", "FV 03")], "olive", "right"),
+    "grill-1": ("section", GRILL, [("Shish Tawook", "GR 01"), ("Chicken Kebab", "GR 02"), ("Lamb Kebab", "GR 03")], "pomegranate", "right"),
     "grill-hero": ("hero", GRILL, [("Arabic Mixed Grill", "GR 07")], "zaatar", None),
     "grill-2": ("section", GRILL, [("Grilled Chicken Wings", "GR 04"), ("Chicken Souvlaki", "GR 05"), ("Mediterranean Grilled Fish", "GR 06")], "zaatar_sumac", "right"),
     "grill-3": ("section", GRILL, [("Vegetarian Seekh Kebabs", "GR 08"), ("Grilled Chicken", "GR 09")], "olive", None),
@@ -45,6 +46,7 @@ FOOD = {
 # The source photos for these three dips all look like hummus, so describe
 # each dish instead of using a reference photo.
 NO_PHOTO = {
+    "Lamb Kebab": "four thick, plump, hand-shaped minced lamb kofta on flat metal skewers laid directly on the platter, a rich deep mahogany red-brown colour with dark char marks, visibly juicy, flecks of parsley and onion in the meat, with grilled whole tomatoes, two blistered green chillies, sliced red onion with sumac and parsley, charred lemon halves and a small bowl of tahini, on a blue-and-terracotta patterned oval platter. NO bread, NO flatbread, NO pita anywhere under or beside the kebabs. It must read instantly as red meat, darker and chunkier than the paler chicken kebabs",
     "Garlic Sauce (Toum)": "a small round ceramic bowl of pure snow-white, fluffy whipped Lebanese garlic sauce (toum) with a smooth glossy surface swirled into soft peaks, a few drops of olive oil and one small parsley leaf on top. No chickpeas, no paprika, no yellow pool of oil, it must look clearly different from hummus",
     "Tahini Sauce": "a small round ceramic bowl of smooth, pourable, pale tan-beige sesame tahini sauce with a silky, slightly runny surface and a spoon drip mark, finished with a thin drizzle of green olive oil, a pinch of chopped parsley and a lemon wedge beside the bowl. No chickpeas, no paprika, it must look clearly different from hummus",
     "Labneh": "a shallow wide plate of thick, bright-white strained yogurt (labneh) spread with a deep swirl made by the back of a spoon, a generous pool of golden olive oil in the swirl, a heavy sprinkle of green za'atar, a few black olives and fresh mint leaves around it. No chickpeas, it must look clearly different from hummus",
@@ -175,7 +177,7 @@ def spirits_prompt():
     right = (
         "VODKA\n" + line("Smirnoff") + line("Absolut") + line("Grey Goose") +
         "\nWINES\n" + line("White Wine", "White Wine (Glass)") + line("Red Wine", "Red Wine (Glass)") +
-        "\nBEERS\n" + "".join(line(n) for n in ["Red Saigon Beer", "Green Saigon Beer", "Heineken", "Budweiser"])
+        "\nBEERS\n" + "".join(line(n) for n in ["Corona", "Heineken", "Green Saigon Beer"])
     )
     return list_page("SPIRITS & BAR", None, left, right, leaf=False)
 
