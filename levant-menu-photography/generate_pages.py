@@ -33,7 +33,7 @@ def call_gemini(prompt, ref_parts, max_retries=5):
         "contents": [{"parts": parts}],
         "generationConfig": {
             "responseModalities": ["TEXT", "IMAGE"],
-            "imageConfig": {"imageSize": "1K", "aspectRatio": "3:4"},
+            "imageConfig": {"imageSize": "2K", "aspectRatio": "3:4"},
         },
     }
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
