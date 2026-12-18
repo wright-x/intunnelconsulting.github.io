@@ -1,0 +1,1402 @@
+[
+ {
+  "title": "Soups, Salads & Raita",
+  "sub": "A warm welcome and refreshing accompaniments.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Tomato Dhaniya Shorba",
+    "price": "119K",
+    "desc": "A gently tangy tomato broth scented with coriander and Indian spices.",
+    "label": "SOUPS & SHORBAS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/tomato-dhaniya-shorba.png",
+    "ref": "/home/claude/kref/tomato-dhaniya-shorba.jpg"
+   },
+   {
+    "name": "Vegetarian Sweet Corn Soup",
+    "price": "119K",
+    "desc": "Sweet corn and tender vegetables in a light, gently thickened broth.",
+    "label": "SOUPS & SHORBAS",
+    "photo": "/home/claude/kesar/gem/sweet-corn-soup.png",
+    "ref": "/home/claude/kref/vegetarian-sweet-corn-soup.jpg"
+   },
+   {
+    "name": "Vegetable Manchow Soup",
+    "price": "129K",
+    "desc": "A spicy vegetable broth topped with crisp noodles, prepared in the Indo-Chinese tradition.",
+    "label": "SOUPS & SHORBAS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/vegetable-manchow-soup.png",
+    "ref": "/home/claude/kref/vegetable-manchow-soup.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Soups, Salads & Raita",
+  "sub": "A warm welcome and refreshing accompaniments.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Plain Curd",
+    "price": "69K",
+    "desc": "Cool, plain yogurt to accompany Indian meals.",
+    "label": "SALADS & RAITA",
+    "photo": "/home/claude/kesar/gem/plain-curd.png",
+    "ref": "/home/claude/kref/plain-curd.jpg"
+   },
+   {
+    "name": "Green Salad",
+    "price": "89K",
+    "desc": "A fresh selection of cucumber, tomato, carrots and greens.",
+    "label": "SALADS & RAITA",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/green-salad.png",
+    "ref": "/home/claude/kref/green-salad.jpg"
+   },
+   {
+    "name": "Boondi Raita",
+    "price": "109K",
+    "desc": "Cool yogurt with tiny gram-flour pearls and aromatic spices.",
+    "label": "SALADS & RAITA",
+    "photo": "/home/claude/kesar/gem/boondi-raita.png",
+    "ref": "/home/claude/kref/boondi-raita.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Soups, Salads & Raita",
+  "sub": "A warm welcome and refreshing accompaniments.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Mixed Raita",
+    "price": "109K",
+    "desc": "Cool yogurt mixed with chopped vegetables and cumin.",
+    "label": "SALADS & RAITA",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/mix-raita.png",
+    "ref": "/home/claude/kref/mixed-raita.jpg"
+   },
+   {
+    "name": "Plain Papad",
+    "price": "40K",
+    "desc": "Thin, crisp lentil wafer.",
+    "label": "PAPAD & ACCOMPANIMENTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/plain-papad.png",
+    "ref": "/home/claude/kref/plain-papad.jpg"
+   },
+   {
+    "name": "Masala Papad",
+    "price": "59K",
+    "desc": "Crisp papad topped with a spiced vegetable mix.",
+    "label": "PAPAD & ACCOMPANIMENTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/masala-papad.png",
+    "ref": "/home/claude/kref/masala-papad.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Street Food & Chaat",
+  "sub": "A warm welcome, followed by the vibrant flavours of India.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Pani Puri",
+    "price": "99K",
+    "desc": "Six crisp hollow shells to fill with tangy, spiced water.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/pani-puri-shots.png",
+    "ref": "/home/claude/kref/pani-puri.jpg"
+   },
+   {
+    "name": "Vegetable Samosa",
+    "price": "109K",
+    "desc": "Golden triangular pastries filled with seasoned potatoes and peas.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/vegetable-samosa-with-mint-chutney.png",
+    "ref": "/home/claude/kref/vegetable-samosa.jpg"
+   },
+   {
+    "name": "Aloo Tikki Chaat",
+    "price": "139K",
+    "desc": "Crisp potato patties layered with cool yogurt and tangy chutneys.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/aloo-tikki-chaat.png",
+    "ref": "/home/claude/kref/aloo-tikki-chaat.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Street Food & Chaat",
+  "sub": "A warm welcome, followed by the vibrant flavours of India.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Dahi Papdi Chaat",
+    "price": "139K",
+    "desc": "Crunchy savoury wafers with cool yogurt and tangy tamarind.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/dahi-papdi-chaat.png",
+    "ref": "/home/claude/kref/dahi-papdi-chaat.jpg"
+   },
+   {
+    "name": "Dahi Puri",
+    "price": "139K",
+    "desc": "Crisp hollow puris filled with yogurt and tangy chutneys.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/kesar/gem/dahi-puri.png",
+    "ref": "/home/claude/kref/dahi-puri.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Street Food & Chaat",
+  "sub": "A warm welcome, followed by the vibrant flavours of India.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Sev Puri",
+    "price": "139K",
+    "desc": "Crisp puris topped with savoury fillings, chutneys and crunchy sev.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/kesar/gem/sev-puri.png",
+    "ref": "/home/claude/kref/sev-puri.jpg"
+   },
+   {
+    "name": "Samosa Chaat",
+    "price": "149K",
+    "desc": "Crushed samosa served with tangy chutneys and traditional chaat toppings.",
+    "label": "STREET FOOD & CHAAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/samosa-chaat.png",
+    "ref": "/home/claude/kref/samosa-chaat.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Farsan & Tea-time",
+  "sub": "Gujarati traditions and small bites to savour.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Besan Chilla",
+    "price": "139K",
+    "desc": "A savoury gram-flour pancake seasoned with Indian spices.",
+    "label": "GUJARATI FARSAN",
+    "photo": "/home/claude/kesar/gem/besan-chilla.png",
+    "ref": "/home/claude/kref/besan-chilla.jpg"
+   },
+   {
+    "name": "Khaman Dhokla",
+    "price": "139K",
+    "desc": "Soft, steamed Gujarati gram-flour cakes with a fragrant mustard-seed tempering.",
+    "label": "GUJARATI FARSAN",
+    "photo": "/home/claude/kesar/gem/khaman-dhokla.png",
+    "ref": "/home/claude/kref/khaman-dhokla.jpg"
+   },
+   {
+    "name": "Moong Dal Chilla",
+    "price": "149K",
+    "desc": "A savoury pancake made with ground moong lentils and spices.",
+    "label": "GUJARATI FARSAN",
+    "photo": "/home/claude/kesar/gem/moong-dal-chilla.png",
+    "ref": "/home/claude/kref/moong-dal-chilla.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Farsan & Tea-time",
+  "sub": "Gujarati traditions and small bites to savour.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Indori Poha",
+    "price": "139K",
+    "desc": "Flattened rice tossed with peanuts and coriander, inspired by the streets of Indore.",
+    "label": "BREAKFAST & TEA-TIME",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/poha.png",
+    "ref": "/home/claude/kref/indori-poha.jpg"
+   },
+   {
+    "name": "Mixed Vegetable Pakora",
+    "price": "149K",
+    "desc": "Assorted vegetables coated in chickpea-flour batter and fried until golden.",
+    "label": "BREAKFAST & TEA-TIME",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/mix-vegetable-pakora.png",
+    "ref": "/home/claude/kref/mixed-vegetable-pakora.jpg"
+   },
+   {
+    "name": "Pakora & Masala Chai Combo",
+    "price": "199K",
+    "desc": "Crisp mixed vegetable fritters paired with a cup of spiced Indian milk tea.",
+    "label": "BREAKFAST & TEA-TIME",
+    "photo": "/home/claude/kesar/gem/pakora-chai-combo.png",
+    "ref": "/home/claude/kref/pakora-masala-chai-combo.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Quick Bites",
+  "sub": "Familiar favourites, freshly prepared.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "French Fries",
+    "price": "129K",
+    "desc": "Golden potato fries with a crisp exterior and soft centre.",
+    "label": "FRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/small-plates-bar-bites/french-fries.png",
+    "ref": "/home/claude/kref/french-fries.jpg"
+   },
+   {
+    "name": "Peri Peri Fries",
+    "price": "149K",
+    "desc": "Crisp potato fries tossed with a lively peri peri seasoning.",
+    "label": "FRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/small-plates-bar-bites/peri-peri-fries.png",
+    "ref": "/home/claude/kref/peri-peri-fries.jpg"
+   },
+   {
+    "name": "Cheesy French Fries",
+    "price": "169K",
+    "desc": "Crisp golden fries topped with melted cheese.",
+    "label": "FRIES",
+    "photo": "/home/claude/kesar/gem/cheesy-french-fries.png",
+    "ref": "/home/claude/kref/cheesy-french-fries.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Quick Bites",
+  "sub": "Familiar favourites, freshly prepared.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Masala Maggi",
+    "price": "139K",
+    "desc": "Maggi noodles tossed with a savoury Indian masala.",
+    "label": "MAGGI NOODLES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/masala-maggi.png",
+    "ref": "/home/claude/kref/masala-maggi.jpg"
+   },
+   {
+    "name": "Vegetable Maggi",
+    "price": "159K",
+    "desc": "Maggi noodles tossed with vegetables and savoury masala.",
+    "label": "MAGGI NOODLES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/vegetable-maggi.png",
+    "ref": "/home/claude/kref/vegetable-maggi.jpg"
+   },
+   {
+    "name": "Cheese Maggi",
+    "price": "179K",
+    "desc": "Maggi noodles enriched with melted cheese.",
+    "label": "MAGGI NOODLES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/cheese-and-vegetable-maggi.png",
+    "ref": "/home/claude/kref/cheese-maggi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "From the Tandoor",
+  "sub": "Vegetarian specialities, roasted with care.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Achari Paneer Tikka",
+    "price": "219K",
+    "desc": "Indian cottage cheese roasted with tangy, pickle-inspired spices.",
+    "label": "PANEER TIKKA",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/achari-paneer-tikka.png",
+    "ref": "/home/claude/kref/achari-paneer-tikka.jpg"
+   },
+   {
+    "name": "Classic Paneer Tikka",
+    "price": "219K",
+    "desc": "Indian cottage cheese marinated in yogurt and spices, roasted in the tandoor.",
+    "label": "PANEER TIKKA",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/paneer-tikka.png",
+    "ref": "/home/claude/kref/classic-paneer-tikka.jpg"
+   },
+   {
+    "name": "Malai Paneer Tikka",
+    "price": "229K",
+    "desc": "Tandoor-roasted Indian cottage cheese in a creamy cashew and spice marinade.",
+    "label": "PANEER TIKKA",
+    "photo": "/home/claude/kesar/gem/malai-paneer-tikka.png",
+    "ref": "/home/claude/kref/malai-paneer-tikka.jpg"
+   }
+  ]
+ },
+ {
+  "title": "From the Tandoor",
+  "sub": "Vegetarian specialities, roasted with care.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Aloo Bharwan Tikka",
+    "price": "209K",
+    "desc": "Stuffed potatoes roasted in the tandoor until golden.",
+    "label": "VEGETABLES & SHARING",
+    "photo": "/home/claude/kesar/gem/aloo-bharwan-tikka.png",
+    "ref": "/home/claude/kref/aloo-bharwan-tikka.jpg"
+   },
+   {
+    "name": "Mushroom Tikka",
+    "price": "219K",
+    "desc": "Marinated mushrooms chargrilled for a delicate smoky finish.",
+    "label": "VEGETABLES & SHARING",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/mushroom-tikka.png",
+    "ref": "/home/claude/kref/mushroom-tikka.jpg"
+   },
+   {
+    "name": "Vegetarian Tikka Platter",
+    "price": "399K",
+    "desc": "A sharing selection of tandoor-roasted paneer, stuffed potatoes and mushrooms.",
+    "label": "VEGETABLES & SHARING",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/vegetarian-tandoori-platter.png",
+    "ref": "/home/claude/kref/vegetarian-tikka-platter.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Vegetarian Starters",
+  "sub": "Golden bites and savoury Indian specialities.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Crispy Corn",
+    "price": "159K",
+    "desc": "Golden crisp corn kernels tossed with savoury seasonings.",
+    "label": "VEGETARIAN STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/chaat-fast-sellers/crispy-corn.png",
+    "ref": "/home/claude/kref/crispy-corn.jpg"
+   },
+   {
+    "name": "Corn Cheese Balls",
+    "price": "179K",
+    "desc": "Golden savoury bites with a soft corn and cheese centre.",
+    "label": "VEGETARIAN STARTERS",
+    "photo": "/home/claude/kesar/gem/corn-cheese-balls.png",
+    "ref": "/home/claude/kref/corn-cheese-balls.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Vegetarian Starters",
+  "sub": "Golden bites and savoury Indian specialities.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Hara Bhara Kebab",
+    "price": "189K",
+    "desc": "Savoury green vegetable patties seasoned with Indian spices.",
+    "label": "VEGETARIAN STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/small-plates-bar-bites/hara-bhara-kebab.png",
+    "ref": "/home/claude/kref/hara-bhara-kebab.jpg"
+   },
+   {
+    "name": "Dahi Ke Kebab",
+    "price": "199K",
+    "desc": "Delicate yogurt-based kebabs with a golden exterior and soft centre.",
+    "label": "VEGETARIAN STARTERS",
+    "photo": "/home/claude/kesar/gem/dahi-ke-kebab.png",
+    "ref": "/home/claude/kref/dahi-ke-kebab.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Indo-Chinese Kitchen",
+  "sub": "Bold flavours and the lively character of the wok.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Honey Chilli Potato",
+    "price": "169K",
+    "desc": "Crisp potato pieces tossed in a sweet-and-spicy glaze.",
+    "label": "WOK-TOSSED STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/honey-chilli-potato.png",
+    "ref": "/home/claude/kref/honey-chilli-potato.jpg"
+   },
+   {
+    "name": "Gobi 65",
+    "price": "169K",
+    "desc": "Crisp cauliflower florets tossed with a lively Indian spice blend.",
+    "label": "WOK-TOSSED STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/gobi-65.png",
+    "ref": "/home/claude/kref/gobi-65.jpg"
+   },
+   {
+    "name": "Vegetable Manchurian",
+    "price": "189K",
+    "desc": "Savoury vegetable balls prepared in Indo-Chinese style, available dry or with gravy.",
+    "label": "WOK-TOSSED STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/veg-manchurian-gravy.png",
+    "ref": "/home/claude/kref/vegetable-manchurian.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Indo-Chinese Kitchen",
+  "sub": "Bold flavours and the lively character of the wok.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Crispy Salt and Pepper",
+    "price": "189K",
+    "desc": "Seasoned with salt and freshly cracked black pepper.",
+    "label": "WOK-TOSSED STARTERS",
+    "photo": "/home/claude/kesar/gem/crispy-salt-and-pepper.png",
+    "ref": "/home/claude/kref/crispy-salt-and-pepper.jpg"
+   },
+   {
+    "name": "Chilli Paneer",
+    "price": "209K",
+    "desc": "Indian cottage cheese and peppers tossed in a glossy ginger-and-chilli glaze.",
+    "label": "WOK-TOSSED STARTERS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/chilli-paneer.png",
+    "ref": "/home/claude/kref/chilli-paneer.jpg"
+   },
+   {
+    "name": "Vegetable Fried Rice",
+    "price": "149K",
+    "desc": "Wok-fried rice with vegetables and savoury soy seasoning.",
+    "label": "NOODLES & FRIED RICE",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/fried-rice.png",
+    "ref": "/home/claude/kref/vegetable-fried-rice.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Indo-Chinese Kitchen",
+  "sub": "Bold flavours and the lively character of the wok.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Vegetable Hakka Noodles",
+    "price": "149K",
+    "desc": "Springy noodles wok-tossed with vegetables in the Indo-Chinese tradition.",
+    "label": "NOODLES & FRIED RICE",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/hakka-noodles.png",
+    "ref": "/home/claude/kref/vegetable-hakka-noodles.jpg"
+   },
+   {
+    "name": "Schezwan Fried Rice",
+    "price": "169K",
+    "desc": "Wok-fried rice with a fiery Schezwan chilli and garlic seasoning.",
+    "label": "NOODLES & FRIED RICE",
+    "photo": "/home/claude/kesar/gem/schezwan-fried-rice.png",
+    "ref": "/home/claude/kref/schezwan-fried-rice.jpg"
+   },
+   {
+    "name": "Schezwan Noodles",
+    "price": "169K",
+    "desc": "Wok-tossed noodles with a bold chilli and garlic seasoning.",
+    "label": "NOODLES & FRIED RICE",
+    "photo": "/home/claude/kesar/gem/schezwan-noodles.png",
+    "ref": "/home/claude/kref/schezwan-noodles.jpg"
+   }
+  ]
+ },
+ {
+  "title": "South Indian Kitchen",
+  "sub": "The timeless traditions of the southern table.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Plain Dosa",
+    "price": "149K",
+    "desc": "A thin, crisp rice-and-lentil crepe served with sambar and chutney.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/plain-dosa.png",
+    "ref": "/home/claude/kref/plain-dosa.jpg"
+   },
+   {
+    "name": "Butter Dosa",
+    "price": "169K",
+    "desc": "A golden rice-and-lentil crepe finished with butter.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/butter-masala-dosa.png",
+    "ref": "/home/claude/kref/butter-dosa.jpg"
+   },
+   {
+    "name": "Original Masala Dosa",
+    "price": "189K",
+    "desc": "A crisp rice-and-lentil crepe filled with seasoned potatoes.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/masala-dosa.png",
+    "ref": "/home/claude/kref/original-masala-dosa.jpg"
+   }
+  ]
+ },
+ {
+  "title": "South Indian Kitchen",
+  "sub": "The timeless traditions of the southern table.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Mysore Masala Dosa",
+    "price": "209K",
+    "desc": "A golden crepe with spicy red chutney and seasoned potato filling.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/mysore-masala-dosa.png",
+    "ref": "/home/claude/kref/mysore-masala-dosa.jpg"
+   },
+   {
+    "name": "Spring Dosa",
+    "price": "209K",
+    "desc": "A crisp South Indian dosa with a savoury vegetable filling.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/spring-dosa.png",
+    "ref": "/home/claude/kref/spring-dosa.jpg"
+   }
+  ]
+ },
+ {
+  "title": "South Indian Kitchen",
+  "sub": "The timeless traditions of the southern table.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Cheese Masala Dosa",
+    "price": "219K",
+    "desc": "A crisp South Indian crepe filled with seasoned potatoes and cheese.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/cheese-masala-dosa.png",
+    "ref": "/home/claude/kref/cheese-masala-dosa.jpg"
+   },
+   {
+    "name": "Chili Paneer Dosa",
+    "price": "229K",
+    "desc": "A crisp rice-and-lentil crepe filled with spicy chili paneer.",
+    "label": "DOSA SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/chili-paneer-dosa.png",
+    "ref": "/home/claude/kref/chili-paneer-dosa.jpg"
+   }
+  ]
+ },
+ {
+  "title": "South Indian Classics",
+  "sub": "Traditional rice and lentil favourites.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Idli Sambar",
+    "price": "149K",
+    "desc": "Three soft steamed rice cakes served with traditional lentil sambar.",
+    "label": "IDLI, VADA & UTTAPAM",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/idli-2-pieces.png",
+    "ref": "/home/claude/kref/idli-sambar.jpg"
+   },
+   {
+    "name": "Medu Vada Sambar",
+    "price": "149K",
+    "desc": "Golden lentil fritters served with warming sambar.",
+    "label": "IDLI, VADA & UTTAPAM",
+    "photo": "/home/claude/kesar/gem/medu-vada-sambar.png",
+    "ref": "/home/claude/kref/medu-vada-sambar.jpg"
+   },
+   {
+    "name": "Onion Uttapam",
+    "price": "159K",
+    "desc": "A soft South Indian savoury pancake topped with onions.",
+    "label": "IDLI, VADA & UTTAPAM",
+    "photo": "/home/claude/kesar/gem/onion-uttapam.png",
+    "ref": "/home/claude/kref/onion-uttapam.jpg"
+   }
+  ]
+ },
+ {
+  "title": "South Indian Classics",
+  "sub": "Traditional rice and lentil favourites.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Tomato Uttapam",
+    "price": "159K",
+    "desc": "A soft South Indian savoury pancake topped with tomatoes.",
+    "label": "IDLI, VADA & UTTAPAM",
+    "photo": "/home/claude/kesar/gem/tomato-uttapam.png",
+    "ref": "/home/claude/kref/tomato-uttapam.jpg"
+   },
+   {
+    "name": "Vegetable Uttapam",
+    "price": "179K",
+    "desc": "A thick South Indian savoury pancake topped with seasonal vegetables.",
+    "label": "IDLI, VADA & UTTAPAM",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/mix-vegetable-uttapam.png",
+    "ref": "/home/claude/kref/vegetable-uttapam.jpg"
+   },
+   {
+    "name": "Curd Rice with Pickle",
+    "price": "159K",
+    "desc": "Soft rice mixed with cool yogurt and aromatic tempering, served with pickle.",
+    "label": "SOUTH INDIAN RICE",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/curd-rice-pickle.png",
+    "ref": "/home/claude/kref/curd-rice-with-pickle.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Dal & Comfort Meals",
+  "sub": "Slow-cooked lentils and satisfying Indian classics.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Dal Fry",
+    "price": "179K",
+    "desc": "Lentils finished with a fragrant tempering of Indian spices.",
+    "label": "DAL, LENTILS & LEGUMES",
+    "photo": "/home/claude/kesar/gem/dal-fry.png",
+    "ref": "/home/claude/kref/dal-fry.jpg"
+   },
+   {
+    "name": "Dal Tadka",
+    "price": "189K",
+    "desc": "Yellow lentils finished with a fragrant ghee tempering.",
+    "label": "DAL, LENTILS & LEGUMES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/dal-tadka.png",
+    "ref": "/home/claude/kref/dal-tadka.jpg"
+   },
+   {
+    "name": "Dal Makhani",
+    "price": "199K",
+    "desc": "Slow-cooked black lentils with butter and a rich, creamy finish.",
+    "label": "DAL, LENTILS & LEGUMES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/daal-bukhara.png",
+    "ref": "/home/claude/kref/dal-makhani.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Dal & Comfort Meals",
+  "sub": "Slow-cooked lentils and satisfying Indian classics.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Punjabi Chole",
+    "price": "199K",
+    "desc": "Chickpeas simmered in a tangy, robust Punjabi masala.",
+    "label": "DAL, LENTILS & LEGUMES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/chana-masala.png",
+    "ref": "/home/claude/kref/punjabi-chole.jpg"
+   },
+   {
+    "name": "Rajma Masala",
+    "price": "199K",
+    "desc": "Red kidney beans simmered in a rich onion and tomato gravy.",
+    "label": "DAL, LENTILS & LEGUMES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/rajma-masala.png",
+    "ref": "/home/claude/kref/rajma-masala.jpg"
+   },
+   {
+    "name": "Rajma Chawal",
+    "price": "199K",
+    "desc": "Red kidney bean curry served with steamed rice.",
+    "label": "INDIAN COMFORT MEALS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/rajma-chawal.png",
+    "ref": "/home/claude/kref/rajma-chawal.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Dal & Comfort Meals",
+  "sub": "Slow-cooked lentils and satisfying Indian classics.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Chole Bhature",
+    "price": "199K",
+    "desc": "Fluffy fried bhature breads paired with savoury Punjabi chickpeas.",
+    "label": "INDIAN COMFORT MEALS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/chole-bhature.png",
+    "ref": "/home/claude/kref/chole-bhature.jpg"
+   },
+   {
+    "name": "Amritsari Kulcha & Chole",
+    "price": "199K",
+    "desc": "Stuffed Amritsari flatbread served with spiced Punjabi chickpeas.",
+    "label": "INDIAN COMFORT MEALS",
+    "photo": "/home/claude/kesar/gem/amritsari-kulcha-chole.png",
+    "ref": "/home/claude/kref/amritsari-kulcha-chole.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Vegetable & Kofta Curries",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Jeera Aloo",
+    "price": "169K",
+    "desc": "Tender potatoes tossed with roasted cumin and aromatic spices.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/jeera-aloo.png",
+    "ref": "/home/claude/kref/jeera-aloo.jpg"
+   },
+   {
+    "name": "Aloo Gobi Adraki",
+    "price": "179K",
+    "desc": "Cauliflower and potatoes cooked with ginger and Indian spices.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/main-curries/aloo-gobhi.png",
+    "ref": "/home/claude/kref/aloo-gobi-adraki.jpg"
+   },
+   {
+    "name": "Masala Bhindi",
+    "price": "189K",
+    "desc": "Tender okra tossed with a fragrant blend of Indian spices.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/main-curries/bhindi-masala.png",
+    "ref": "/home/claude/kref/masala-bhindi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Vegetable & Kofta Curries",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Mixed Vegetable Curry",
+    "price": "199K",
+    "desc": "Seasonal vegetables simmered in a traditional Indian masala.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/veg-jalfrezi.png",
+    "ref": "/home/claude/kref/mixed-vegetable-curry.jpg"
+   },
+   {
+    "name": "Mushroom Do Pyaza",
+    "price": "209K",
+    "desc": "Mushrooms cooked with onions added in two stages and aromatic spices.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/kesar/gem/mushroom-do-pyaza.png",
+    "ref": "/home/claude/kref/mushroom-do-pyaza.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Vegetable & Kofta Curries",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Mushroom Matar",
+    "price": "209K",
+    "desc": "Mushrooms and green peas simmered in a spiced tomato gravy.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/kesar/gem/mushroom-matar.png",
+    "ref": "/home/claude/kref/mushroom-matar.jpg"
+   },
+   {
+    "name": "Malai Kofta",
+    "price": "219K",
+    "desc": "Soft savoury dumplings served in a velvety, aromatic curry.",
+    "label": "VEGETABLE & KOFTA CURRIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/malai-kofta.png",
+    "ref": "/home/claude/kref/malai-kofta.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Paneer Specialities",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Matar Paneer",
+    "price": "219K",
+    "desc": "Indian cottage cheese and green peas simmered in a spiced gravy.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/matar-paneer.png",
+    "ref": "/home/claude/kref/matar-paneer.jpg"
+   },
+   {
+    "name": "Paneer Bhurji",
+    "price": "219K",
+    "desc": "Crumbled Indian cottage cheese cooked with savoury spices.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/paneer-bhurji.png",
+    "ref": "/home/claude/kref/paneer-bhurji.jpg"
+   },
+   {
+    "name": "Paneer Butter Masala",
+    "price": "219K",
+    "desc": "Tender Indian cottage cheese in a silky tomato and butter gravy.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/paneer-butter-masala.png",
+    "ref": "/home/claude/kref/paneer-butter-masala.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Paneer Specialities",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Paneer Lababdar",
+    "price": "229K",
+    "desc": "Indian cottage cheese simmered in a rich onion and tomato masala.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/paneer-lababdar.png",
+    "ref": "/home/claude/kref/paneer-lababdar.jpg"
+   },
+   {
+    "name": "Kadhai Paneer",
+    "price": "239K",
+    "desc": "Indian cottage cheese cooked with peppers and a robust blend of house spices.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/kadai-paneer.png",
+    "ref": "/home/claude/kref/kadhai-paneer.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Paneer Specialities",
+  "sub": "Classic curries, paneer and seasonal vegetables.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Paneer Tikka Masala",
+    "price": "239K",
+    "desc": "Roasted Indian cottage cheese simmered in a rich masala gravy.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/paneer-tikka-masala.png",
+    "ref": "/home/claude/kref/paneer-tikka-masala.jpg"
+   },
+   {
+    "name": "Shahi Paneer",
+    "price": "239K",
+    "desc": "Indian cottage cheese in a rich, delicately spiced gravy.",
+    "label": "PANEER SPECIALITIES",
+    "photo": "/home/claude/kesar/gem/shahi-paneer.png",
+    "ref": "/home/claude/kref/shahi-paneer.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Gujarat & Rajasthan",
+  "sub": "A celebration of the vegetarian heritage of western India.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Methi Thepla",
+    "price": "159K",
+    "desc": "Thin fenugreek flatbread served with pickle, a Gujarati favourite.",
+    "label": "FLAVOURS OF GUJARAT",
+    "photo": "/home/claude/kesar/gem/methi-thepla.png",
+    "ref": "/home/claude/kref/methi-thepla.jpg"
+   },
+   {
+    "name": "Gujarati Kadhi",
+    "price": "199K",
+    "desc": "A traditional Gujarati yogurt curry balancing gentle sweetness and tang.",
+    "label": "FLAVOURS OF GUJARAT",
+    "photo": "/home/claude/kesar/gem/gujarati-kadhi.png",
+    "ref": "/home/claude/kref/gujarati-kadhi.jpg"
+   },
+   {
+    "name": "Sev Tameta Nu Shaak",
+    "price": "199K",
+    "desc": "Tangy Gujarati tomato curry finished with crisp gram-flour sev.",
+    "label": "FLAVOURS OF GUJARAT",
+    "photo": "/home/claude/kesar/gem/sev-tameta-nu-shaak.png",
+    "ref": "/home/claude/kref/sev-tameta-nu-shaak.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Gujarat & Rajasthan",
+  "sub": "A celebration of the vegetarian heritage of western India.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Masala Khichdi",
+    "price": "209K",
+    "desc": "A spiced rice and lentil preparation with traditional Indian seasonings.",
+    "label": "FLAVOURS OF GUJARAT",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/dal-khichdi.png",
+    "ref": "/home/claude/kref/masala-khichdi.jpg"
+   },
+   {
+    "name": "Marwari Aloo Pyaaz",
+    "price": "189K",
+    "desc": "Potatoes and onions cooked in a traditional Marwari-style masala.",
+    "label": "ROYAL RAJASTHAN",
+    "photo": "/home/claude/kesar/gem/marwari-aloo-pyaaz.png",
+    "ref": "/home/claude/kref/marwari-aloo-pyaaz.jpg"
+   },
+   {
+    "name": "Gatte Ki Sabzi",
+    "price": "199K",
+    "desc": "Traditional Rajasthani gram-flour dumplings simmered in a spiced regional gravy.",
+    "label": "ROYAL RAJASTHAN",
+    "photo": "/home/claude/kesar/gem/gatte-ki-sabzi.png",
+    "ref": "/home/claude/kref/gatte-ki-sabzi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Gujarat & Rajasthan",
+  "sub": "A celebration of the vegetarian heritage of western India.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Rajasthani Kadhi Pakora",
+    "price": "199K",
+    "desc": "Tangy Rajasthani yogurt curry enriched with soft savoury fritters.",
+    "label": "ROYAL RAJASTHAN",
+    "photo": "/home/claude/kesar/gem/rajasthani-kadhi-pakora.png",
+    "ref": "/home/claude/kref/rajasthani-kadhi-pakora.jpg"
+   },
+   {
+    "name": "Jodhpuri Aloo",
+    "price": "209K",
+    "desc": "Rustic potatoes tossed with a warming blend of Rajasthani spices.",
+    "label": "ROYAL RAJASTHAN",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/main-curries/dum-aloo.png",
+    "ref": "/home/claude/kref/jodhpuri-aloo.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Roti & Naan",
+  "sub": "Fresh flatbreads from the tandoor and griddle.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Tandoori Roti",
+    "price": "59K",
+    "desc": "Traditional whole-wheat flatbread baked in the tandoor.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/tandoori-roti.png",
+    "ref": "/home/claude/kref/tandoori-roti.jpg"
+   },
+   {
+    "name": "Plain Naan",
+    "price": "69K",
+    "desc": "Soft, traditional Indian flatbread baked in the tandoor.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/plain-naan.png",
+    "ref": "/home/claude/kref/plain-naan.jpg"
+   },
+   {
+    "name": "Tandoori Butter Roti",
+    "price": "69K",
+    "desc": "Whole-wheat tandoor-baked flatbread finished with butter.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/kesar/gem/tandoori-butter-roti.png",
+    "ref": "/home/claude/kref/tandoori-butter-roti.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Roti & Naan",
+  "sub": "Fresh flatbreads from the tandoor and griddle.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Missi Roti",
+    "price": "79K",
+    "desc": "A savoury gram-flour and wheat flatbread seasoned with spices.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/kesar/gem/missi-roti.png",
+    "ref": "/home/claude/kref/missi-roti.jpg"
+   },
+   {
+    "name": "Butter Naan",
+    "price": "89K",
+    "desc": "Soft tandoor-baked naan brushed with butter.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/butter-naan.png",
+    "ref": "/home/claude/kref/butter-naan.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Roti & Naan",
+  "sub": "Fresh flatbreads from the tandoor and griddle.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Garlic Naan",
+    "price": "99K",
+    "desc": "Soft naan flavoured with garlic and coriander.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/garlic-naan.png",
+    "ref": "/home/claude/kref/garlic-naan.jpg"
+   },
+   {
+    "name": "Cheese Naan",
+    "price": "119K",
+    "desc": "Soft Indian naan filled with melted cheese.",
+    "label": "ROTI & NAAN",
+    "photo": "/home/claude/kesar/gem/cheese-naan.png",
+    "ref": "/home/claude/kref/cheese-naan.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Layered & Stuffed Parathas",
+  "sub": "Fresh flatbreads from the tandoor and griddle.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Lachha Paratha",
+    "price": "99K",
+    "desc": "Flaky whole-wheat flatbread with delicate, golden layers.",
+    "label": "LAYERED & STUFFED PARATHAS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/lachha-paratha.png",
+    "ref": "/home/claude/kref/lachha-paratha.jpg"
+   },
+   {
+    "name": "Aloo Paratha",
+    "price": "139K",
+    "desc": "Golden wheat flatbread filled with seasoned potatoes.",
+    "label": "LAYERED & STUFFED PARATHAS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/aloo-paratha.png",
+    "ref": "/home/claude/kref/aloo-paratha.jpg"
+   },
+   {
+    "name": "Gobi Paratha",
+    "price": "139K",
+    "desc": "Whole-wheat flatbread stuffed with seasoned cauliflower.",
+    "label": "LAYERED & STUFFED PARATHAS",
+    "photo": "/home/claude/kesar/gem/gobi-paratha.png",
+    "ref": "/home/claude/kref/gobi-paratha.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Layered & Stuffed Parathas",
+  "sub": "Fresh flatbreads from the tandoor and griddle.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Onion Paratha",
+    "price": "139K",
+    "desc": "Whole-wheat flatbread filled with seasoned onions.",
+    "label": "LAYERED & STUFFED PARATHAS",
+    "photo": "/home/claude/kesar/gem/onion-paratha.png",
+    "ref": "/home/claude/kref/onion-paratha.jpg"
+   },
+   {
+    "name": "Paneer Paratha",
+    "price": "149K",
+    "desc": "Golden flatbread filled with crumbled Indian cottage cheese and spices.",
+    "label": "LAYERED & STUFFED PARATHAS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/paneer-paratha.png",
+    "ref": "/home/claude/kref/paneer-paratha.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Rice & Biryani",
+  "sub": "Fragrant basmati and traditional rice preparations.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Steamed Basmati Rice",
+    "price": "89K",
+    "desc": "Simply steamed, fluffy long-grain basmati rice.",
+    "label": "RICE & DUM BIRYANI",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/steamed-basmati-rice.png",
+    "ref": "/home/claude/kref/steamed-basmati-rice.jpg"
+   },
+   {
+    "name": "Jeera Rice",
+    "price": "99K",
+    "desc": "Fragrant basmati rice finished with roasted cumin.",
+    "label": "RICE & DUM BIRYANI",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/jeera-rice.png",
+    "ref": "/home/claude/kref/jeera-rice.jpg"
+   },
+   {
+    "name": "Khichdi",
+    "price": "199K",
+    "desc": "A homestyle preparation of rice and lentils, cooked together until tender.",
+    "label": "RICE & DUM BIRYANI",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/rice-khichdi/dal-khichdi.png",
+    "ref": "/home/claude/kref/khichdi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Rice & Biryani",
+  "sub": "Fragrant basmati and traditional rice preparations.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Vegetable Dum Biryani",
+    "price": "229K",
+    "desc": "Basmati rice layered with seasoned vegetables and slow-cooked on dum.",
+    "label": "RICE & DUM BIRYANI",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/vegetable-dum-biryani.png",
+    "ref": "/home/claude/kref/vegetable-dum-biryani.jpg"
+   },
+   {
+    "name": "Paneer Dum Biryani",
+    "price": "249K",
+    "desc": "Basmati rice layered with spiced Indian cottage cheese and slow-cooked on dum.",
+    "label": "RICE & DUM BIRYANI",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/paneer-dum-biryani.png",
+    "ref": "/home/claude/kref/paneer-dum-biryani.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Sweet Endings",
+  "sub": "A final taste of India\u2019s sweet traditions.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Vanilla Ice Cream",
+    "price": "79K",
+    "desc": "A classic chilled vanilla ice cream.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/desserts/ice-cream-vanilla.png",
+    "ref": "/home/claude/kref/vanilla-ice-cream.jpg"
+   },
+   {
+    "name": "Gulab Jamun",
+    "price": "99K",
+    "desc": "Soft, warm milk-solid dumplings soaked in sweet syrup.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/hot-gulab-jamun.png",
+    "ref": "/home/claude/kref/gulab-jamun.jpg"
+   },
+   {
+    "name": "Saffron Rice Kheer",
+    "price": "109K",
+    "desc": "Creamy rice pudding delicately scented with saffron.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/kheer.png",
+    "ref": "/home/claude/kref/saffron-rice-kheer.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Sweet Endings",
+  "sub": "A final taste of India\u2019s sweet traditions.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Gajar Ka Halwa",
+    "price": "119K",
+    "desc": "Slow-cooked carrot dessert with ghee and toasted nuts.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/gajar-halwa.png",
+    "ref": "/home/claude/kref/gajar-ka-halwa.jpg"
+   },
+   {
+    "name": "Shahi Tukda",
+    "price": "139K",
+    "desc": "A traditional Indian bread dessert with a rich, sweet milk preparation.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/kesar/gem/shahi-tukda.png",
+    "ref": "/home/claude/kref/shahi-tukda.jpg"
+   },
+   {
+    "name": "Gulab Jamun with Ice Cream",
+    "price": "149K",
+    "desc": "Warm syrup-soaked gulab jamun served with ice cream.",
+    "label": "TRADITIONAL INDIAN DESSERTS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/gulab-jamun-with-vanilla-ice-cream.png",
+    "ref": "/home/claude/kref/gulab-jamun-with-ice-cream.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Indian Teas & Warm Drinks",
+  "sub": "Warming Indian teas and refreshing drinks.",
+  "part": 1,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Masala Chai",
+    "price": "69K",
+    "desc": "Traditional Indian milk tea brewed with warming spices.",
+    "label": "INDIAN TEAS & WARM DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/masala-chai.png",
+    "ref": "/home/claude/kref/masala-chai.jpg"
+   },
+   {
+    "name": "Elaichi Chai",
+    "price": "79K",
+    "desc": "Hot milk tea infused with cardamom.",
+    "label": "INDIAN TEAS & WARM DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/adrak-ginger-chai.png",
+    "ref": "/home/claude/kref/elaichi-chai.jpg"
+   },
+   {
+    "name": "Indian Coffee",
+    "price": "89K",
+    "desc": "A warm, aromatic Indian-style coffee.",
+    "label": "INDIAN TEAS & WARM DRINKS",
+    "photo": "/home/claude/kesar/gem/indian-coffee.png",
+    "ref": "/home/claude/kref/indian-coffee.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Indian Teas & Warm Drinks",
+  "sub": "Warming Indian teas and refreshing drinks.",
+  "part": 2,
+  "parts": 2,
+  "items": [
+   {
+    "name": "Hot Chocolate",
+    "price": "109K",
+    "desc": "A smooth, rich hot cocoa drink.",
+    "label": "INDIAN TEAS & WARM DRINKS",
+    "photo": "/home/claude/kesar/gem/hot-chocolate.png",
+    "ref": "/home/claude/kref/hot-chocolate.jpg"
+   },
+   {
+    "name": "Kesar Badam Hot Milk",
+    "price": "119K",
+    "desc": "Warm milk infused with saffron and almonds.",
+    "label": "INDIAN TEAS & WARM DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/elaichi-masala-milk.png",
+    "ref": "/home/claude/kref/kesar-badam-hot-milk.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Chilled Drinks",
+  "sub": "Warming Indian teas and refreshing drinks.",
+  "part": 1,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Water",
+    "price": "25K",
+    "desc": "Drinking water.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/still-sparkling-water.png",
+    "ref": "/home/claude/kref/water.jpg"
+   },
+   {
+    "name": "Cold Drinks",
+    "price": "49K",
+    "desc": "A selection of chilled soft drinks.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/soft-drink.png",
+    "ref": "/home/claude/kref/cold-drinks.jpg"
+   },
+   {
+    "name": "Fresh Lime Soda",
+    "price": "79K",
+    "desc": "A refreshing sparkling drink with fresh lime.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/fresh-lime-soda.png",
+    "ref": "/home/claude/kref/fresh-lime-soda.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Chilled Drinks",
+  "sub": "Warming Indian teas and refreshing drinks.",
+  "part": 2,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Masala Chaas",
+    "price": "89K",
+    "desc": "A light, spiced Indian buttermilk drink.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/masala-chaas.png",
+    "ref": "/home/claude/kref/masala-chaas.jpg"
+   },
+   {
+    "name": "Sweet or Salted Lassi",
+    "price": "109K",
+    "desc": "A traditional chilled yogurt drink, served sweet or salted.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/traditional-sweet-lassi.png",
+    "ref": "/home/claude/kref/sweet-or-salted-lassi.jpg"
+   },
+   {
+    "name": "Mango Lassi",
+    "price": "119K",
+    "desc": "A chilled yogurt drink blended with mango.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/indian-kitchen-menu-photography/output/mango-lassi.png",
+    "ref": "/home/claude/kref/mango-lassi.jpg"
+   }
+  ]
+ },
+ {
+  "title": "Chilled Drinks",
+  "sub": "Warming Indian teas and refreshing drinks.",
+  "part": 3,
+  "parts": 3,
+  "items": [
+   {
+    "name": "Rose Lassi",
+    "price": "119K",
+    "desc": "A chilled yogurt drink flavoured with rose.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/kesar/gem/rose-lassi.png",
+    "ref": "/home/claude/kref/rose-lassi.jpg"
+   },
+   {
+    "name": "Chocolate Smoothie",
+    "price": "119K",
+    "desc": "A chilled blended chocolate drink.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/juices-smoothies-iced-tea/chocolate-mocha-smoothie.png",
+    "ref": "/home/claude/kref/chocolate-smoothie.jpg"
+   },
+   {
+    "name": "Strawberry Smoothie",
+    "price": "119K",
+    "desc": "A refreshing blended strawberry drink.",
+    "label": "CHILLED DRINKS",
+    "photo": "/home/claude/intunnelconsulting.github.io/theater-menu-photography/output/juices-smoothies-iced-tea/strawberry-delight-smoothie.png",
+    "ref": "/home/claude/kref/strawberry-smoothie.jpg"
+   }
+  ]
+ }
+]
