@@ -534,7 +534,7 @@
     "ref": "/home/claude/kref/butter-dosa.jpg"
    },
    {
-    "name": "Original Masala Dosa",
+    "name": "Masala Dosa",
     "price": "189K",
     "desc": "A crisp rice-and-lentil crepe filled with seasoned potatoes.",
     "label": "DOSA SPECIALITIES",
@@ -1185,7 +1185,7 @@
  },
  {
   "title": "Sweet Endings",
-  "sub": "A final taste of India\u2019s sweet traditions.",
+  "sub": "A final taste of India’s sweet traditions.",
   "part": 1,
   "parts": 2,
   "items": [
@@ -1217,7 +1217,7 @@
  },
  {
   "title": "Sweet Endings",
-  "sub": "A final taste of India\u2019s sweet traditions.",
+  "sub": "A final taste of India’s sweet traditions.",
   "part": 2,
   "parts": 2,
   "items": [
