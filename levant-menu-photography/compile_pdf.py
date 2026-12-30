@@ -4,6 +4,7 @@ import os
 
 ORDER = [
     "cover",
+    "intro",  # welcome page: halal/veg, Google QR, phone, address
     "soups-2", "soups-1", "starters-2",
     "sides-1",
     "salads-1", "salads-2",
@@ -11,12 +12,13 @@ ORDER = [
     "favourites-hero", "favourites-1", "favourites-2", "favourites-3", "favourites-4", "favourites-5",
     "grill-hero", "grill-1", "grill-2", "grill-3",
     "rice-hero", "rice-1", "rice-2", "rice-3",
-    "biryani-1", "biryani-2",
+    "biryani-1",
     "bread", "bread-2", "dessert",
     "vegetarian-1", "vegetarian-2",
     "drinks-list",
     "spirits-list",
     "closing",
+    "back",  # back cover: logo centred + footer details
 ]
 
 SRC_DIR = "pages_output"
