@@ -416,8 +416,6 @@ items += [
          "A single neat scoop of rich dark chocolate ice cream, garnished with chocolate shavings."),
     item("Kheer", 90, "creamy rice pudding slow-cooked with milk, garnished with nuts and saffron", cat, "dessert_bowl",
          "Creamy pale rice pudding topped with slivered almonds, pistachios and a few saffron strands."),
-    item("Gajar Halwa", 110, "classic carrot pudding cooked with milk, garnished with nuts", cat, "dessert_bowl",
-         "A generous, large portion mounded high and filling the bowl completely: rich glossy orange-red carrot pudding topped with slivered almonds and pistachios."),
 ]
 
 with open("menu_items.json", "w") as f:

@@ -767,7 +767,7 @@ DIVIDER_BEFORE = {
 # veg_split_chunks entirely when a category key is present here.
 MANUAL_GROUPS = {
     "Desserts": [
-        ["Gulab Jamun with Vanilla Ice Cream", "Kheer", "Gajar Halwa"],
+        ["Gulab Jamun with Vanilla Ice Cream", "Kheer"],
         ["Ice Cream (Vanilla)", "Ice Cream (Chocolate)"],
     ],
 }
