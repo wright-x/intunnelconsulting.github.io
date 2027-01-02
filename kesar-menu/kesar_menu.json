@@ -9,17 +9,17 @@
     "items": [
      {
       "name": "Tomato Dhaniya Shorba",
-      "price": "119K",
+      "price": "99K",
       "desc": "A gently tangy tomato broth scented with coriander and Indian spices."
      },
      {
       "name": "Vegetarian Sweet Corn Soup",
-      "price": "119K",
+      "price": "109K",
       "desc": "Sweet corn and tender vegetables in a light, gently thickened broth."
      },
      {
       "name": "Vegetable Manchow Soup",
-      "price": "129K",
+      "price": "119K",
       "desc": "A spicy vegetable broth topped with crisp noodles, prepared in the Indo-Chinese tradition."
      }
     ]
@@ -39,12 +39,12 @@
      },
      {
       "name": "Boondi Raita",
-      "price": "109K",
+      "price": "99K",
       "desc": "Cool yogurt with tiny gram-flour pearls and aromatic spices."
      },
      {
       "name": "Mixed Raita",
-      "price": "109K",
+      "price": "99K",
       "desc": "Cool yogurt mixed with chopped vegetables and cumin."
      }
     ]
@@ -148,12 +148,12 @@
      },
      {
       "name": "Mixed Vegetable Pakora",
-      "price": "149K",
+      "price": "119K",
       "desc": "Assorted vegetables coated in chickpea-flour batter and fried until golden."
      },
      {
       "name": "Pakora & Masala Chai Combo",
-      "price": "199K",
+      "price": "149K",
       "desc": "Crisp mixed vegetable fritters paired with a cup of spiced Indian milk tea."
      }
     ]
@@ -217,17 +217,17 @@
     "items": [
      {
       "name": "Achari Paneer Tikka",
-      "price": "219K",
+      "price": "199K",
       "desc": "Indian cottage cheese roasted with tangy, pickle-inspired spices."
      },
      {
       "name": "Classic Paneer Tikka",
-      "price": "219K",
+      "price": "199K",
       "desc": "Indian cottage cheese marinated in yogurt and spices, roasted in the tandoor."
      },
      {
       "name": "Malai Paneer Tikka",
-      "price": "229K",
+      "price": "199K",
       "desc": "Tandoor-roasted Indian cottage cheese in a creamy cashew and spice marinade."
      }
     ]
@@ -237,12 +237,12 @@
     "items": [
      {
       "name": "Aloo Bharwan Tikka",
-      "price": "209K",
+      "price": "199K",
       "desc": "Stuffed potatoes roasted in the tandoor until golden."
      },
      {
       "name": "Mushroom Tikka",
-      "price": "219K",
+      "price": "199K",
       "desc": "Marinated mushrooms chargrilled for a delicate smoky finish."
      },
      {
@@ -264,22 +264,22 @@
     "items": [
      {
       "name": "Crispy Corn",
-      "price": "159K",
+      "price": "119K",
       "desc": "Golden crisp corn kernels tossed with savoury seasonings."
      },
      {
       "name": "Corn Cheese Balls",
-      "price": "179K",
+      "price": "139K",
       "desc": "Golden savoury bites with a soft corn and cheese centre."
      },
      {
       "name": "Hara Bhara Kebab",
-      "price": "189K",
+      "price": "149K",
       "desc": "Savoury green vegetable patties seasoned with Indian spices."
      },
      {
       "name": "Dahi Ke Kebab",
-      "price": "199K",
+      "price": "179K",
       "desc": "Delicate yogurt-based kebabs with a golden exterior and soft centre."
      }
     ]
@@ -311,12 +311,12 @@
      },
      {
       "name": "Crispy Salt and Pepper",
-      "price": "189K",
+      "price": "149K",
       "desc": "Seasoned with salt and freshly cracked black pepper."
      },
      {
       "name": "Chilli Paneer",
-      "price": "209K",
+      "price": "199K",
       "desc": "Indian cottage cheese and peppers tossed in a glossy ginger-and-chilli glaze."
      }
     ]
@@ -452,7 +452,7 @@
     "items": [
      {
       "name": "Dal Fry",
-      "price": "179K",
+      "price": "169K",
       "desc": "Lentils finished with a fragrant tempering of Indian spices."
      },
      {
@@ -467,12 +467,12 @@
      },
      {
       "name": "Punjabi Chole",
-      "price": "199K",
+      "price": "189K",
       "desc": "Chickpeas simmered in a tangy, robust Punjabi masala."
      },
      {
       "name": "Rajma Masala",
-      "price": "199K",
+      "price": "189K",
       "desc": "Red kidney beans simmered in a rich onion and tomato gravy."
      }
     ]
@@ -482,7 +482,7 @@
     "items": [
      {
       "name": "Rajma Chawal",
-      "price": "199K",
+      "price": "209K",
       "desc": "Red kidney bean curry served with steamed rice."
      },
      {
@@ -514,17 +514,17 @@
      },
      {
       "name": "Aloo Gobi Adraki",
-      "price": "179K",
+      "price": "169K",
       "desc": "Cauliflower and potatoes cooked with ginger and Indian spices."
      },
      {
       "name": "Masala Bhindi",
-      "price": "189K",
+      "price": "179K",
       "desc": "Tender okra tossed with a fragrant blend of Indian spices."
      },
      {
       "name": "Mixed Vegetable Curry",
-      "price": "199K",
+      "price": "189K",
       "desc": "Seasonal vegetables simmered in a traditional Indian masala."
      },
      {
@@ -539,7 +539,7 @@
      },
      {
       "name": "Malai Kofta",
-      "price": "219K",
+      "price": "209K",
       "desc": "Soft savoury dumplings served in a velvety, aromatic curry."
      }
     ]
@@ -608,17 +608,17 @@
      },
      {
       "name": "Gujarati Kadhi",
-      "price": "199K",
+      "price": "169K",
       "desc": "A traditional Gujarati yogurt curry balancing gentle sweetness and tang."
      },
      {
       "name": "Sev Tameta Nu Shaak",
-      "price": "199K",
+      "price": "169K",
       "desc": "Tangy Gujarati tomato curry finished with crisp gram-flour sev."
      },
      {
       "name": "Masala Khichdi",
-      "price": "209K",
+      "price": "199K",
       "desc": "A spiced rice and lentil preparation with traditional Indian seasonings."
      }
     ]
@@ -628,22 +628,22 @@
     "items": [
      {
       "name": "Marwari Aloo Pyaaz",
-      "price": "189K",
+      "price": "179K",
       "desc": "Potatoes and onions cooked in a traditional Marwari-style masala."
      },
      {
       "name": "Gatte Ki Sabzi",
-      "price": "199K",
+      "price": "179K",
       "desc": "Traditional Rajasthani gram-flour dumplings simmered in a spiced regional gravy."
      },
      {
       "name": "Rajasthani Kadhi Pakora",
-      "price": "199K",
+      "price": "169K",
       "desc": "Tangy Rajasthani yogurt curry enriched with soft savoury fritters."
      },
      {
       "name": "Jodhpuri Aloo",
-      "price": "209K",
+      "price": "179K",
       "desc": "Rustic potatoes tossed with a warming blend of Rajasthani spices."
      }
     ]
