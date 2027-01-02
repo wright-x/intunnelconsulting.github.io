@@ -17,7 +17,7 @@ p2=logo+cell('vegmomo','Veg Momos',100,'Steamed, with red chilli chutney','6 pcs
  +cell('paneermomo','Paneer Momos',120,'Soft paneer filling','6 pcs',152,113,66,110.5)\
  +cell('idli','Idli Sambhar',100,'With hot sambhar and coconut chutney','',58,174,59,171)\
  +cell('sandwich','Veg Grilled Sandwich',120,'Green chutney, loaded with veg','',152,173.5,53,171,2)\
- +'<div class="rule"><span>Drinks</span></div>'+drink('chai','Masala Chai',50,15,28,55.5)+drink('cola','Cold Drink',30,99,36,120.5)+drink('water','Water',20,158,37,173.5)+foot
+ +'<div class="rule"><span>Drinks</span></div>'+drink('chai','Masala Chai',50,18,35,50.5)+drink('cola','Cold Drink',30,99,36,120.5)+drink('water','Water',20,158,37,173.5)+foot
 css='''
 @font-face{font-family:Shri;src:url(node_modules/@fontsource/shrikhand/files/shrikhand-latin-400-normal.woff2)}
 @font-face{font-family:Cas;src:url(node_modules/@fontsource/libre-caslon-text/files/libre-caslon-text-latin-700-normal.woff2)}
@@ -29,11 +29,11 @@ body{width:210mm;color:#FFF3DC;-webkit-print-color-adjust:exact;--sh:#240510}
 h3{font:400 18pt/1.05 Shri;color:#FFF3DC;white-space:nowrap}.d{font:500 10.5pt/1.25 Bric;margin-top:.5mm;color:#FFE3C2}
 .pr{font:400 22pt/1 Shri;color:#FFB81C;margin-top:.9mm}.pr span{font:700 10.5pt/1 Bric;color:#FFF3DC;margin-left:2mm}
 .big h3{font-size:27pt}.big .d{font-size:13pt;margin-top:1mm}.big .pr{font-size:33pt;margin-top:2mm}
-.logo{position:absolute;left:50%;top:36.5mm;width:110mm;height:42mm;margin-left:-55mm;font-family:Shri;transform:rotate(-4deg)}
+.logo{position:absolute;left:50%;top:29.5mm;width:110mm;height:42mm;margin-left:-55mm;font-family:Shri;transform:rotate(-4deg)}
 .logo span{position:absolute;white-space:nowrap;line-height:1}
 .logo .a,.logo .c{font-size:25pt;color:#FFF3DC;text-shadow:.3mm .3mm 0 var(--sh),.6mm .6mm 0 var(--sh),.9mm .9mm 0 var(--sh)}
-.logo .b{font-size:70pt;color:#FFB81C;text-shadow:.45mm .45mm 0 var(--sh),.9mm .9mm 0 var(--sh),1.35mm 1.35mm 0 var(--sh),1.8mm 1.8mm 0 var(--sh)}
-.logo .a{left:21mm;top:0}.logo .b{left:16mm;top:6mm}.logo .c{left:57mm;top:28.5mm}
+.logo .b{font-size:78pt;color:#FFB81C;text-shadow:.45mm .45mm 0 var(--sh),.9mm .9mm 0 var(--sh),1.35mm 1.35mm 0 var(--sh),1.8mm 1.8mm 0 var(--sh)}
+.logo .a{left:17mm;top:0}.logo .b{left:11mm;top:6mm}.logo .c{left:59mm;top:31mm}
 .rule{position:absolute;left:18mm;right:18mm;top:196mm;display:flex;align-items:center;gap:5mm;font:400 20pt/1 Shri;color:#FFB81C}.rule:before,.rule:after{content:"";flex:1;height:.3mm;background:#D9A94E}
 .ft{position:absolute;left:33mm;right:33mm;top:250.5mm;height:25mm;display:grid;grid-template-columns:1fr 1.1fr 1fr}.ft>div{text-align:center}.ft>div+div{border-left:.25mm solid #B98A3E}
 .ft img{display:block;height:7mm;margin:0 auto 1.4mm}.ft b{display:block;font:700 12.5pt/1 Cas;letter-spacing:.04em;color:#F2C568;white-space:nowrap}.ft i{display:block;font:600 8.5pt/1.25 Bric;margin-top:1.3mm;color:#FFF3DC}
