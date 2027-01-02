@@ -6,7 +6,7 @@ f=b.astype(np.float32); gold=lambda a:np.clip((a[...,1]-45)/75,0,1)
 bot=f[int(.80*h):].copy(); plain=np.median(f[int(.8*h):int(.95*h),int(.3*w):int(.7*w)].reshape(-1,3),0); print('plain',plain[::-1])
 # outside-the-arch area -> plain burgundy like the footer
 g=(f[...,1]>62).astype(np.uint8); cut=int(.1015*h); g[:cut]=0
-wall=cv2.dilate(g,np.ones((5,5))); ff=wall.copy(); m=np.zeros((h+2,w+2),np.uint8); cv2.floodFill(ff,m,(w//2,5),2); out=(ff==2); print('outside frac',out.mean(), 'inside leaked', out[int(.5*h),w//2])
+G=gold(f); G[:cut]=0; n_,l_,st_,_=cv2.connectedComponentsWithStats((G>.55).astype(np.uint8)); g=np.isin(l_,[i for i in range(1,n_) if st_[i,2]>.5*w or st_[i,3]>.3*h]).astype(np.uint8); wall=cv2.dilate(g,np.ones((5,5))); ff=wall.copy(); m=np.zeros((h+2,w+2),np.uint8); cv2.floodFill(ff,m,(w//2,5),2); out=(ff==2); print('outside frac',out.mean(), 'inside leaked', out[int(.5*h),w//2])
 sc=cv2.GaussianBlur(cv2.dilate(out.astype(np.uint8),np.ones((3,3))).astype(np.float32),(0,0),1.5)[...,None]; rng=np.random.default_rng(1)
 al=gold(f); al[:cut]=0; n_,l_,st_,_=cv2.connectedComponentsWithStats((al>.55).astype(np.uint8)); big=np.isin(l_,[i for i in range(1,n_) if st_[i,2]>.5*w or st_[i,3]>.3*h]); al=(al*cv2.GaussianBlur(cv2.dilate(big.astype(np.uint8),np.ones((5,5))).astype(np.float32),(0,0),1))[...,None]; base=plain+rng.normal(0,1.2,(h,w,1)).astype(np.float32); f2=f*(1-sc)+(base*(1-al)+f*al)*sc; f2[:cut]=base[:cut]
 Hn=int(w*297/210); ys=np.array([0,.1015,.345,.86,1])*h; yd=np.array([0,.068,.212,.868,1])*Hn
